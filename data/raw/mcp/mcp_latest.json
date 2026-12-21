@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-15T11:05:14.012682",
+  "timestamp": "2026-12-21T21:56:29.254560",
   "sources": {
-    "imf": {
-      "error": "Failed to start MCP server: [Errno 2] No such file or directory: 'C:/Program Files/nodejs/node.exe'"
-    },
     "news": {
       "error": "Failed to start MCP server: [Errno 2] No such file or directory: 'mcp-servers/mcp-news/target/release/mcp-news.exe'"
+    },
+    "imf": {
+      "error": "Failed to start MCP server: [Errno 2] No such file or directory: 'C:/Program Files/nodejs/node.exe'"
     },
     "world_intel": {
       "error": "Failed to start MCP server: Initialize timed out after 180s"
